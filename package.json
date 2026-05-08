@@ -2,8 +2,13 @@
   "name": "@org/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "show": "nx show projects",
+    "start": "nx serve shop",
+    "check": "nx run-many -t lint test build"
+  },
   "private": true,
+  "packageManager": "pnpm@10.33.2",
   "dependencies": {
     "@angular-devkit/build-angular": "21.2.7",
     "@angular/common": "21.2.9",
